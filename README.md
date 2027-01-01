@@ -28,6 +28,11 @@ Try it on the included `sample_messy.csv` to see duplicates, blank rows, and mes
 - Normalizes headers (` Customer Name ` -> `customer_name`), de-duplicates repeated headers
 - Summary report: rows in, duplicates/empty removed, rows out
 
+## Tests
+```bash
+python3 -m unittest test_csv_cleaner -v
+```
+
 ---
 
 ## 🤝 Work With Me
@@ -35,7 +40,7 @@ Try it on the included `sample_messy.csv` to see duplicates, blank rows, and mes
 Free tool by **Muhammad Ahtisham Irfan** — Front-End Developer & Virtual Assistant helping small businesses and agencies with clean, fast websites and reliable remote support.
 
 - 💬 WhatsApp: https://wa.me/923079783046
-- 💼 LinkedIn: https://www.linkedin.com/in/muhammad-ahtisham-irfan/
+- 💼 LinkedIn: https://www.linkedin.com/in/ahtisham-irfan/
 - 📧 Email: ahtishamsoftwaredeveloper@gmail.com
 
 MIT License — free to use, share, and modify.
